@@ -1,0 +1,20 @@
+# CHANGELOG
+
+تغییرات مهم پروژه به ترتیب زمانی (جدیدترین در بالا).
+
+## [Stage 0.1] — 2026-12-05 — تصمیم پشته فنی و پوش به GitHub
+- D-001 قطعی شد: هسته وب با **PHP/Laravel** (گزینه A) — با تأیید صریح مالک. شرح Next.js/Supabase لغو شد.
+- D-002: تأیید کامیت/پوش مرحله ۰ به مخزن GitHub `hamidshafiei117798-web/Aghooshe-Ravan` (شاخه main).
+- کل ساختار مرحله ۰ (۳۰ فایل) به GitHub پوش شد.
+- مسیر فاز ۰۹ (معماری) باز شد؛ Blocker برطرف شد.
+
+## [Stage 0] — 2026-12-05 — Repository Foundation
+- ایجاد ساختار کامل مخزن مطابق AI Project Development Master Protocol.
+- قرار دادن دو سند حاکم در `docs/`:
+  - `docs/AI-Project-Development-Master-Protocol.md`
+  - `docs/Universal-Project-Bootstrap-Prompt.md`
+- ایجاد فایل‌های ریشه: `README.md`, `PROJECT-STATUS.md`, `DECISIONS.md`, `CHANGELOG.md`, `AGENTS.md`, `.gitignore`.
+- ایجاد پوشه‌های فاز `docs/00-foundation/` تا `docs/19-mobile/` با README هر فاز.
+- ایجاد پوشه `prompts/` برای فاز ۱۳.
+- ثبت تصمیم D-000 (چارچوب حاکم FROZEN) و D-001 (تعارض پشته فنی OPEN).
+- وضعیت: در انتظار تأیید مالک جهت کامیت/پوش به GitHub.

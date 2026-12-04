@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# PHP / Laravel
+/vendor
+/node_modules
+/storage/app/*
+/storage/framework/*
+/storage/logs/*
+bootstrap/cache/*.php
+*.log
+composer.lock
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.next/
+.cache/
+
+# Builds & uploads
+public/uploads/temp/*
+!public/uploads/temp/.gitkeep
