@@ -1,14 +1,14 @@
 # PROJECT-STATUS
 
 ```text
-Current Phase:   Phase 01 — Idea Development (در انتظار تأیید شروع)
-Current Stage:   Phase 00 — Project Foundation COMPLETE
+Current Phase:   Phase 02 — Market Research (در انتظار تأیید شروع)
+Current Stage:   Phase 01 — Idea Development COMPLETE
 Current Task:    —
-Status:          PHASE 00 COMPLETE — pushed to GitHub (branch: main)؛ Phase 01 pending approval
-Last Completed:  Phase 00 — Project Foundation (00-project-brief, 01-vision, 02-success-definition) + push
-Next:            Phase 01 — Idea Development (01-problem-definition, 02-solution-hypotheses, 03-assumptions, 04-critical-questions)
+Status:          PHASE 01 COMPLETE — pushed to GitHub (branch: main)؛ Phase 02 pending approval
+Last Completed:  Phase 01 — Idea Development (01-problem-definition, 02-solution-hypotheses, 03-assumptions, 04-critical-questions) + push
+Next:            Phase 02 — Market Research (market overview, competitors, competitive matrix, user pain research, market gaps, research sources)
 Blockers:        هیچ
-Open Items:      A-002 (تأیید نام/نقش «یاسمن») — pending owner confirmation
+Open Items:      A-002 (تأیید نام/نقش «یاسمن»)؛ بررسی حقوقی A-013/A-014 پیش از Launch Gate
 ```
 
 ## مراحل طی‌شده (تکرار نمی‌شوند)
@@ -18,6 +18,7 @@ Open Items:      A-002 (تأیید نام/نقش «یاسمن») — pending own
 | ورودی پروژه (ایده/مسئله/کاربران/بازار/مدل محصول/محدودیت‌ها) | PROVIDED BY OWNER | شرح کامل پروژه «آغوش روان» توسط مالک ارائه شد. |
 | Stage 0 — Repository Foundation | COMPLETE — pushed | ساختار مخزن + دو سند حاکم (بایت‌به‌بایت) + ۳۰ فایل. |
 | Phase 00 — Project Foundation | COMPLETE — pushed | سه فایل: 00-project-brief, 01-vision, 02-success-definition. فرضیات A-001..A-005 ثبت شد. |
+| Phase 01 — Idea Development | COMPLETE — pushed | چهار فایل: problem-definition, solution-hypotheses, assumptions (A-001..A-015), critical-questions (Q-001..Q-008). |
 
 ## نقشه کامل فازها و مراحل باقیمانده
 
@@ -26,7 +27,7 @@ Open Items:      A-002 (تأیید نام/نقش «یاسمن») — pending own
 | # | فاز | مسیر docs/ | وضعیت |
 |---|---|---|---|
 | 00 | Project Foundation | `00-foundation/` | COMPLETE — pushed (۳ فایل: brief/vision/success) |
-| 01 | Idea Development | `01-idea/` | باقی‌مانده |
+| 01 | Idea Development | `01-idea/` | COMPLETE — pushed (۴ فایل) |
 | 02 | Market Research | `02-research/` | باقی‌مانده |
 | 03 | Idea Validation | `03-validation/` | باقی‌مانده |
 | 04 | Product Definition | `04-product/` | باقی‌مانده |
