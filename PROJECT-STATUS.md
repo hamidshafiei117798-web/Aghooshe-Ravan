@@ -1,12 +1,12 @@
 # PROJECT-STATUS
 
 ```text
-Current Phase:   Phase 02 — Market Research (در انتظار تأیید شروع)
-Current Stage:   Phase 01 — Idea Development COMPLETE
+Current Phase:   Phase 03 — Idea Validation (در انتظار تأیید شروع)
+Current Stage:   Phase 02 — Market Research COMPLETE
 Current Task:    —
-Status:          PHASE 01 COMPLETE — pushed to GitHub (branch: main)؛ Phase 02 pending approval
-Last Completed:  Phase 01 — Idea Development (01-problem-definition, 02-solution-hypotheses, 03-assumptions, 04-critical-questions) + push
-Next:            Phase 02 — Market Research (market overview, competitors, competitive matrix, user pain research, market gaps, research sources)
+Status:          PHASE 02 COMPLETE — pushed to GitHub (branch: main)؛ Research Gate PASS؛ Phase 03 pending approval
+Last Completed:  Phase 02 — Market Research (6 files: market-overview, competitors, competitive-matrix, user-pain, market-gaps, research-sources) + push
+Next:            Phase 03 — Idea Validation (validation-plan, demand-validation, risk-register, go-no-go)
 Blockers:        هیچ
 Open Items:      A-002 (تأیید نام/نقش «یاسمن»)؛ بررسی حقوقی A-013/A-014 پیش از Launch Gate
 ```
@@ -19,6 +19,7 @@ Open Items:      A-002 (تأیید نام/نقش «یاسمن»)؛ بررسی ح
 | Stage 0 — Repository Foundation | COMPLETE — pushed | ساختار مخزن + دو سند حاکم (بایت‌به‌بایت) + ۳۰ فایل. |
 | Phase 00 — Project Foundation | COMPLETE — pushed | سه فایل: 00-project-brief, 01-vision, 02-success-definition. فرضیات A-001..A-005 ثبت شد. |
 | Phase 01 — Idea Development | COMPLETE — pushed | چهار فایل: problem-definition, solution-hypotheses, assumptions (A-001..A-015), critical-questions (Q-001..Q-008). |
+| Phase 02 — Market Research | COMPLETE — pushed | شش فایل + ۳۴ منبع واقعی. رقبا: سیمیاروم/هانه/medinfinit/hamrahcare. Research Gate PASS. |
 
 ## نقشه کامل فازها و مراحل باقیمانده
 
@@ -28,7 +29,7 @@ Open Items:      A-002 (تأیید نام/نقش «یاسمن»)؛ بررسی ح
 |---|---|---|---|
 | 00 | Project Foundation | `00-foundation/` | COMPLETE — pushed (۳ فایل: brief/vision/success) |
 | 01 | Idea Development | `01-idea/` | COMPLETE — pushed (۴ فایل) |
-| 02 | Market Research | `02-research/` | باقی‌مانده |
+| 02 | Market Research | `02-research/` | COMPLETE — pushed (۶ فایل + ۳۴ منبع) — Research Gate PASS |
 | 03 | Idea Validation | `03-validation/` | باقی‌مانده |
 | 04 | Product Definition | `04-product/` | باقی‌مانده |
 | 05 | Product Rules | `05-rules/` | باقی‌مانده |
