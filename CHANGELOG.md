@@ -2,6 +2,16 @@
 
 تغییرات مهم پروژه به ترتیب زمانی (جدیدترین در بالا).
 
+## [Phase 02] — 2026-12-11 — Market Research
+- تحقیق واقعی وب با WebSearch؛ تولید شش فایل در `docs/02-research/`: `01-market-overview.md`, `02-competitors.md`, `03-competitive-matrix.md`, `04-user-pain-research.md`, `05-market-gaps.md`, `06-research-sources.md`.
+- ۳۴ منبع واقعی (S1..S34): منابع علمی همتادار (PMC/PubMed/Nature/Frontiers/Archives of Iranian Medicine)، گزارش‌های بازار، وب‌سایت‌های رقبا، نهادهای رسمی (PCOIRAN/irimc).
+- آمار واقعی ایران: رتبهٔ دوم جهان شیوع اختلالات روانی؛ ~۳۱٪ جمعیت مبتلا؛ IranMHS شیوع ۲۳٫۶٪؛ بار بیماری ۱۰٫۳۱٪.
+- رقبای مستقیم: سیمیاروم، هانه، medinfinit، Hamrah Care (چنددرمانگر، تراپی‌محور، تمرکز دیاسپورا).
+- یافتهٔ کلیدی: ابهام نظارتی (PCOIRAN پروانهٔ اشتغال الزامی؛ irimc: پلتفرم‌های مشاوره آنلاین مجوز ندارند) → بررسی حقوقی A-013/A-014 الزامی.
+- ۹ فرصت بازار (GAP-1..GAP-9) با اولویت‌بندی MVP.
+- Research Gate: PASS (Problem/Competitors/UserPain/Assumptions ✓).
+- وضعیت: pushed به GitHub (شاخه main).
+
 ## [Phase 01] — 2026-12-11 — Idea Development
 - تولید چهار فایل فاز ۰۱ در `docs/01-idea/`: `01-problem-definition.md`, `02-solution-hypotheses.md`, `03-assumptions.md`, `04-critical-questions.md`.
 - تعریف مسئله (Problem Statement، Root Problem، Symptoms، Existing Workarounds، شدت/فراوانی/هزینه).
