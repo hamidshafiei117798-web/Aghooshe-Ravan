@@ -2,6 +2,15 @@
 
 تغییرات مهم پروژه به ترتیب زمانی (جدیدترین در بالا).
 
+## [Phase 01] — 2026-12-11 — Idea Development
+- تولید چهار فایل فاز ۰۱ در `docs/01-idea/`: `01-problem-definition.md`, `02-solution-hypotheses.md`, `03-assumptions.md`, `04-critical-questions.md`.
+- تعریف مسئله (Problem Statement، Root Problem، Symptoms، Existing Workarounds، شدت/فراوانی/هزینه).
+- بررسی پنج راه‌حل (H1..H5) با تحلیل مزایا/معایب/پیچیدگی/هزینه/ریسک/قابلیت توسعه/درآمدزایی؛ RECOMMENDATION: H1 (پلتفرم یکپارچه) با MVP تقلیل‌یافته در فاز ۰۴.
+- استخراج ۱۵ فرض (A-001..A-015) با وضعیت‌های UNTESTED/SUPPORTED؛ فرضیات قانونی (A-013/A-014) برای بررسی حقوقی پیش از Launch Gate.
+- ثبت ۸ سؤال بحرانی (Q-001..Q-008)؛ پاسخ منفی به Q-001/Q-002/Q-003 می‌تواند PIVOT/NO-GO در فاز ۰۳.
+- داده‌های آماری بازار در این فاز UNKNOWN؛ در فاز ۰۲ تحقیق می‌شوند.
+- وضعیت: pushed به GitHub (شاخه main).
+
 ## [Phase 00] — 2026-12-11 — Project Foundation
 - تولید سه فایل فاز ۰۰ در `docs/00-foundation/`: `00-project-brief.md`, `01-vision.md`, `02-success-definition.md`.
 - ثبت ساختاریافته ورودی پروژه (آغوش روان): نام، مسئله، راه‌حل، کاربران، بازار، مدل محصول/کسب‌وکار، محدودیت‌های FROZEN.
