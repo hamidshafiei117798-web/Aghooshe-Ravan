@@ -776,7 +776,7 @@ Analytics
 Hardening
 ```
 
-Frontend باید Responsive و mobile-ready پیاده‌سازی شود، اما در این فاز TWA ساخته نشوند. وجود برنامه آینده برای موبایل مجوز شروع زودهنگام TWA نیست.
+Frontend باید Responsive و mobile-ready پیاده‌سازی شود، اما در این فاز TWA ساخته نشود. وجود برنامه آینده برای موبایل مجوز شروع زودهنگام TWA نیست.
 
 برای حذف وابستگی مالک به Terminal، موارد لازم مانند نصب/به‌روزرسانی مدیریت‌شده، تنظیمات از طریق پنل امن، مدیریت Cache/Queue/Scheduler از طریق Hosting یا Automation، و مستندات GUI-based متناسب با محیط استقرار طراحی شوند. هیچ قابلیت خطرناک مدیریتی نباید صرفاً برای حذف Terminal بدون Authentication، Authorization و Audit مناسب به وب منتقل شود.
 
