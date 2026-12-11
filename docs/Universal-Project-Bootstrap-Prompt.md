@@ -85,7 +85,7 @@ Mobile Technology, if requested = TWA
 Mobile Start Condition = WEBSITE COMPLETE GATE PASSED
 ```
 
-"No Terminal dependency" means the owner and ordinary users MUST NOT be required to run command-line instructions for setup, routine management, or normal use. The AI, automation, hosting platform, or technical team MAY use command-line tools internally and remains responsible for executing and reporting such work. Do not expose unsafe web-based command runners merely to satisfy this constraint.
+“No Terminal dependency” means the owner and ordinary users MUST NOT be required to run command-line instructions for setup, routine management, or normal use. The AI, automation, hosting platform, or technical team MAY use command-line tools internally and remains responsible for executing and reporting such work. Do not expose unsafe web-based command runners merely to satisfy this constraint.
 
 ## Existing Assets
 
