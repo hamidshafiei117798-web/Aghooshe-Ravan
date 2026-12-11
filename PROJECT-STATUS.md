@@ -1,21 +1,23 @@
 # PROJECT-STATUS
 
 ```text
-Current Phase:   Phase 00 — Project Foundation (ورودی مالک ثبت شد؛ محتوای فاز در حال تولید)
-Current Stage:   Stage 0 — Repository Foundation
-Current Task:    ساخت ساختار مخزن و قرار دادن اسناد حاکم پروتکل در مستندات
-Status:          STAGE 0 COMPLETE — committed & pushed to GitHub (branch: main)
-Last Completed:  Stage 0 — Repository Foundation + D-001 (PHP/Laravel) + push به GitHub
-Next:            Phase 00 — تولید محتوای 00-project-brief / 01-vision / 02-success-definition
-Blockers:        هیچ (D-001 قطعی شد: PHP/Laravel)
-Open Decisions:  هیچ (D-001 DECIDED → PHP/Laravel؛ D-002 committed)
+Current Phase:   Phase 01 — Idea Development (در انتظار تأیید شروع)
+Current Stage:   Phase 00 — Project Foundation COMPLETE
+Current Task:    —
+Status:          PHASE 00 COMPLETE — pushed to GitHub (branch: main)؛ Phase 01 pending approval
+Last Completed:  Phase 00 — Project Foundation (00-project-brief, 01-vision, 02-success-definition) + push
+Next:            Phase 01 — Idea Development (01-problem-definition, 02-solution-hypotheses, 03-assumptions, 04-critical-questions)
+Blockers:        هیچ
+Open Items:      A-002 (تأیید نام/نقش «یاسمن») — pending owner confirmation
 ```
 
 ## مراحل طی‌شده (تکرار نمی‌شوند)
 
 | مرحله | وضعیت | توضیح |
 |---|---|---|
-| ورودی پروژه (ایده/مسئله/کاربران/بازار/مدل محصول/محدودیت‌ها) | PROVIDED BY OWNER | شرح کامل پروژه «آغوش روان» توسط مالک ارائه شد — در فاز ۰۰ به‌صورت ساختاریافته ثبت می‌شود، مجدداً پرسیده نمی‌شود. |
+| ورودی پروژه (ایده/مسئله/کاربران/بازار/مدل محصول/محدودیت‌ها) | PROVIDED BY OWNER | شرح کامل پروژه «آغوش روان» توسط مالک ارائه شد. |
+| Stage 0 — Repository Foundation | COMPLETE — pushed | ساختار مخزن + دو سند حاکم (بایت‌به‌بایت) + ۳۰ فایل. |
+| Phase 00 — Project Foundation | COMPLETE — pushed | سه فایل: 00-project-brief, 01-vision, 02-success-definition. فرضیات A-001..A-005 ثبت شد. |
 
 ## نقشه کامل فازها و مراحل باقیمانده
 
@@ -23,7 +25,7 @@ Open Decisions:  هیچ (D-001 DECIDED → PHP/Laravel؛ D-002 committed)
 
 | # | فاز | مسیر docs/ | وضعیت |
 |---|---|---|---|
-| 00 | Project Foundation | `00-foundation/` | ورودی ثبت شد؛ محتوای vision/success باقی‌مانده |
+| 00 | Project Foundation | `00-foundation/` | COMPLETE — pushed (۳ فایل: brief/vision/success) |
 | 01 | Idea Development | `01-idea/` | باقی‌مانده |
 | 02 | Market Research | `02-research/` | باقی‌مانده |
 | 03 | Idea Validation | `03-validation/` | باقی‌مانده |

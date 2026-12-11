@@ -2,6 +2,15 @@
 
 تغییرات مهم پروژه به ترتیب زمانی (جدیدترین در بالا).
 
+## [Phase 00] — 2026-12-11 — Project Foundation
+- تولید سه فایل فاز ۰۰ در `docs/00-foundation/`: `00-project-brief.md`, `01-vision.md`, `02-success-definition.md`.
+- ثبت ساختاریافته ورودی پروژه (آغوش روان): نام، مسئله، راه‌حل، کاربران، بازار، مدل محصول/کسب‌وکار، محدودیت‌های FROZEN.
+- ثبت ۵ فرض اولیه (A-001..A-005)؛ A-002 (نام/نقش «یاسمن») در انتظار تأیید مالک.
+- تعریف Vision / Mission / Long-term Goal / Product Philosophy / Core Value Proposition / Non-vision.
+- تعریف معیارهای موفقیت (پروژه / MVP / ۶‌ماهه / ۱‌ساله) و شرایط شکست ایده.
+- پیاده‌سازی همچنان LOCKED (طبق Bootstrap Prompt §55).
+- وضعیت: pushed به GitHub (شاخه main).
+
 ## [Stage 0.1] — 2026-12-05 — تصمیم پشته فنی و پوش به GitHub
 - D-001 قطعی شد: هسته وب با **PHP/Laravel** (گزینه A) — با تأیید صریح مالک. شرح Next.js/Supabase لغو شد.
 - D-002: تأیید کامیت/پوش مرحله ۰ به مخزن GitHub `hamidshafiei117798-web/Aghooshe-Ravan` (شاخه main).
